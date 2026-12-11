@@ -1,6 +1,5 @@
-# VERITY SHOOTER — Fan Remake v1.0.0
+# VERITY SHOOTER — v1.0.0
 
-Неофициальный фанатский ремейк FPS-игры по мотивам Horror Skunx (Verity).
 
 **Разработчик (Developer): [Hero3959](https://github.com/Hero3959)**
 
