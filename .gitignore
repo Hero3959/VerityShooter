@@ -12,7 +12,8 @@
 # Distributable installer — keep only the shipped files
 !Build/
 Build/*
-!Build/VerityShooter_Setup.exe
+# Installer lives in GitHub Releases, not in the repo
+Build/VerityShooter_Setup.exe
 !Build/README.txt
 !Build/VerityShooter.ico
 !Build/VerityShooter_Setup.iss
